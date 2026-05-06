@@ -88,4 +88,4 @@ p < 0.05 → **Reject H₀ of homoskedasticity.** Heteroskedasticity is formally
 Notable clean results: Romania (R²=0.671, DW=1.93), Cyprus (R²=0.501), Iceland (R²=0.498) — relatively high explanatory power with no autocorrelation concern.
 
 ---Tools
-Python | Excel
+Python |R |Excel
